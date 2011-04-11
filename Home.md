@@ -42,5 +42,3 @@ Tested on following browsers:
 Any comment from you on forum, blog or anywhere else would be a great boost for my morale. Please feel free to express anything concerning the project on the forum.
 
 If you would like to contribute to this project (language localization, …) contact me via project forum.
-
-Finally if you like this project please consider to make a donation via Paypal. It’s easy and I would be very grateful.
