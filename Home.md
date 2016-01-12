@@ -13,14 +13,14 @@ Bonobo Git Server for Windows is a web application you can install on your IIS a
 ## Installation and updating
 You can find detailed manual on the project [knowledge base](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server).
 
-* [Installation](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server_Installation)
-* [Update](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server_Update)
-* [Backup your data](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server_Backup)
+* [Installation](https://bonobogitserver.com/install/)
+* [Update](https://bonobogitserver.com/migration-notes/)
+* [Backup your data](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server_Backup) (Dead)
 
 ## Links
-* [Knowledge Base](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server)
-* [Forum](http://forum.chodounsky.net/viewforum.php?f=7)
-* [Screenshots](http://www.chodounsky.net/bonobo-git-server/bonobo-git-serverscreenshots/)
+* [Knowledge Base](http://wiki.chodounsky.net/index.php?title=Bonobo_Git_Server) (Dead)
+* [Forum](http://forum.chodounsky.net/viewforum.php?f=7) (Dead)
+* [Screenshots](http://www.chodounsky.net/bonobo-git-server/bonobo-git-serverscreenshots/) (Dead)
 
 ## Compatibility
 Compatible with following operatings systems and IIS:
